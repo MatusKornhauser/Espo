@@ -1,0 +1,5 @@
+{
+  "recordViews": {
+    "detail": "autocrm:views/lead/record/detail"
+  }
+}
